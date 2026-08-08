@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+security_report.html
+security_audit.json
